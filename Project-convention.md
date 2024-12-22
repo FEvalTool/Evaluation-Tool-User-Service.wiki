@@ -1,5 +1,3 @@
-# Project convention page
-
 **Table of content:**
 
 - [Variable, class, and constant naming convention](#variable-class-constant-naming-convention)
