@@ -12,4 +12,10 @@ In business perspective, one team has 3 types of users in the priority order: de
 
 Each type of user will have different criteria to evaluate (For example, developer will have some criteria such as how many tasks and defects he/she complete, does they write code clean and logic), and the criteria will be change over time (1-2 years per change).
 
+There will be a special user, where they can managed criteria design and user management (ADMIN)
+
 In technical perspective, this project has 3 main entities: Users, Criteria, and Evaluations.
+
+## Low level design
+Here is the pages for low level design:
+- [ERD_design](ERD Design
