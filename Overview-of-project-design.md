@@ -18,4 +18,4 @@ In technical perspective, this project has 3 main entities: Users, Criteria, and
 
 ## Low level design
 Here is the pages for low level design:
-- [ERD-Design](ERD Design)
+- [ERD Design](ERD-Design)
